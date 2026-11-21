@@ -1,46 +1,51 @@
 {
-  "latest": "1.3.0",
-  "latestCrc": "5A5FC74F",
+  "latest": "1.3.1",
+  "latestCrc": "54687F3B",
   "from": {
     "4056030C": {
       "version": "1.0.0",
-      "url": "patches/updates/wot-1.0.0-to-1.3.0.bin",
-      "size": 3640697
+      "url": "patches/updates/wot-1.0.0-to-1.3.1.bin",
+      "size": 3640231
     },
     "47253C41": {
       "version": "1.1.0",
-      "url": "patches/updates/wot-1.1.0-to-1.3.0.bin",
-      "size": 3550182
+      "url": "patches/updates/wot-1.1.0-to-1.3.1.bin",
+      "size": 3568538
     },
     "8AA8F352": {
       "version": "1.2.0",
-      "url": "patches/updates/wot-1.2.0-to-1.3.0.bin",
-      "size": 3525992
+      "url": "patches/updates/wot-1.2.0-to-1.3.1.bin",
+      "size": 3528156
     },
     "81AF35BA": {
       "version": "1.2.1",
-      "url": "patches/updates/wot-1.2.1-to-1.3.0.bin",
-      "size": 3526508
+      "url": "patches/updates/wot-1.2.1-to-1.3.1.bin",
+      "size": 3529565
     },
     "52866AB5": {
       "version": "1.2.2",
-      "url": "patches/updates/wot-1.2.2-to-1.3.0.bin",
-      "size": 3518494
+      "url": "patches/updates/wot-1.2.2-to-1.3.1.bin",
+      "size": 3511588
     },
     "E5FDE65B": {
       "version": "1.2.3",
-      "url": "patches/updates/wot-1.2.3-to-1.3.0.bin",
-      "size": 3298183
+      "url": "patches/updates/wot-1.2.3-to-1.3.1.bin",
+      "size": 3297855
     },
     "A8AA31E3": {
       "version": "1.2.4",
-      "url": "patches/updates/wot-1.2.4-to-1.3.0.bin",
-      "size": 3290749
+      "url": "patches/updates/wot-1.2.4-to-1.3.1.bin",
+      "size": 3305810
     },
     "F1EEEA17": {
       "version": "1.2.6",
-      "url": "patches/updates/wot-1.2.6-to-1.3.0.bin",
-      "size": 3305876
+      "url": "patches/updates/wot-1.2.6-to-1.3.1.bin",
+      "size": 3317649
+    },
+    "5A5FC74F": {
+      "version": "1.3.0",
+      "url": "patches/updates/wot-1.3.0-to-1.3.1.bin",
+      "size": 2222694
     }
   }
 }
