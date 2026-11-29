@@ -1,51 +1,56 @@
 {
-  "latest": "1.3.1",
-  "latestCrc": "54687F3B",
+  "latest": "1.3.2",
+  "latestCrc": "0E1F6FBC",
   "from": {
     "4056030C": {
       "version": "1.0.0",
-      "url": "patches/updates/wot-1.0.0-to-1.3.1.bin",
-      "size": 3640231
+      "url": "patches/updates/wot-1.0.0-to-1.3.2.bin",
+      "size": 3657762
     },
     "47253C41": {
       "version": "1.1.0",
-      "url": "patches/updates/wot-1.1.0-to-1.3.1.bin",
-      "size": 3568538
+      "url": "patches/updates/wot-1.1.0-to-1.3.2.bin",
+      "size": 3561047
     },
     "8AA8F352": {
       "version": "1.2.0",
-      "url": "patches/updates/wot-1.2.0-to-1.3.1.bin",
-      "size": 3528156
+      "url": "patches/updates/wot-1.2.0-to-1.3.2.bin",
+      "size": 3540157
     },
     "81AF35BA": {
       "version": "1.2.1",
-      "url": "patches/updates/wot-1.2.1-to-1.3.1.bin",
-      "size": 3529565
+      "url": "patches/updates/wot-1.2.1-to-1.3.2.bin",
+      "size": 3534523
     },
     "52866AB5": {
       "version": "1.2.2",
-      "url": "patches/updates/wot-1.2.2-to-1.3.1.bin",
-      "size": 3511588
+      "url": "patches/updates/wot-1.2.2-to-1.3.2.bin",
+      "size": 3511419
     },
     "E5FDE65B": {
       "version": "1.2.3",
-      "url": "patches/updates/wot-1.2.3-to-1.3.1.bin",
-      "size": 3297855
+      "url": "patches/updates/wot-1.2.3-to-1.3.2.bin",
+      "size": 3305758
     },
     "A8AA31E3": {
       "version": "1.2.4",
-      "url": "patches/updates/wot-1.2.4-to-1.3.1.bin",
-      "size": 3305810
+      "url": "patches/updates/wot-1.2.4-to-1.3.2.bin",
+      "size": 3298534
     },
     "F1EEEA17": {
       "version": "1.2.6",
-      "url": "patches/updates/wot-1.2.6-to-1.3.1.bin",
-      "size": 3317649
+      "url": "patches/updates/wot-1.2.6-to-1.3.2.bin",
+      "size": 3317266
     },
     "5A5FC74F": {
       "version": "1.3.0",
-      "url": "patches/updates/wot-1.3.0-to-1.3.1.bin",
-      "size": 2222694
+      "url": "patches/updates/wot-1.3.0-to-1.3.2.bin",
+      "size": 2212159
+    },
+    "54687F3B": {
+      "version": "1.3.1",
+      "url": "patches/updates/wot-1.3.1-to-1.3.2.bin",
+      "size": 893085
     }
   }
 }
