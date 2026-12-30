@@ -6,8 +6,8 @@
 
   /* ── the one thing to edit per release ──────────────────────────── */
   var RELEASE = {
-    version: "1.3.2",
-    date: "28 November 2026"   // shown only if the count can't load ("released ...")
+    version: "1.3.3",
+    date: "30 December 2026"   // shown only if the count can't load ("released ...")
   };
 
   /* ── download counter ───────────────────────────────────────────────
